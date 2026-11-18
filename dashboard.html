@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Campus Events</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+
+            <button id="themeToggle" type="button">
+                🌙 Dark Mode
+            </button>
+
+            <button id="logoutBtn" type="button">
+                Logout
+            </button>
+        </div>
+    </nav>
+    <section class="hero">
+        <h1 id="welcomeMessage">Welcome!</h1>
+        <p>You have successfully logged in.</p>
+    </section>
+<section class="my-events">
+  <h2>My Registered Events</h2>
+  <p>Here are the events you have registered for.</p>
+
+  <div id="myEventsList">
+    Loading your registered events...
+  </div>
+</section>
+    <script type="module" src="dashboard.js"></script>
+    <script src="theme.js"></script>

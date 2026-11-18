@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Campus Events</h2>
+        <button id="logoutBtn">Logout</button>
+        <button id="themeToggle" type="button">
+    🌙 Dark Mode
+</button>
+    </nav>
+
+    <section class="hero">
+        <h1>Admin Dashboard</h1>
+        <p>Manage your campus events here.</p>
+    </section>
+
+
+<section class="admin-stats">
+    <h2>Dashboard Overview</h2>
+    <p>Track your campus event activities.</p>
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3>Total Events</h3>
+            <p id="totalEvents">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Registrations</h3>
+            <p id="totalRegistrations">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Available Seats</h3>
+            <p id="availableSeats">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Active Events</h3>
+            <p id="activeEvents">0</p>
+        </div>
+
+    </div>
+</section>
+
+    <section class="auth-section">
+        <h2>Add New Event</h2>
+
+        <form id="eventForm">
+<button type="button" onclick="addRemainingEvents()">
+  Add 5 Events
+</button>
+            <input type="text" id="eventTitle"
+                placeholder="Event Title" required>
+
+            <textarea id="eventDescription"
+                placeholder="Event Description" required></textarea>
+
+            <select id="eventCategory" required>
+                <option value="">Select Category</option>
+                <option value="Workshop">Workshop</option>
+                <option value="Seminar">Seminar</option>
+                <option value="Sports">Sports</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <input type="datetime-local"
+                id="eventDate" required>
+                <label for="registrationDeadline">
+    Registration Deadline
+</label>
+
+<input type="datetime-local"
+    id="registrationDeadline" required>
+
+            <input type="text" id="eventVenue"
+                placeholder="Event Venue" required>
+                <input type="number" id="eventCapacity"
+    placeholder="Maximum Seats" min="1" value="50" required>
+
+            <input type="url" id="eventImage"
+                placeholder="Event Image URL (optional)">
+
+            <button type="submit">Add Event</button>
+
+        </form>
+    </section>
+
+<section class="manage-events">
+    <h2>Manage Existing Events</h2>
+    <p>View, edit, or delete campus events.</p>
+
+    <div id="adminEventsList">
+        <p>Loading events...</p>
+    </div>
+</section>
+
+
+<!-- MANAGE STUDENT ATTENDANCE -->
+
+<section class="attendance-section">
+
+    <div class="attendance-heading">
+        <span class="attendance-label">ADMIN MANAGEMENT</span>
+        <h2>Manage Student Attendance</h2>
+        <p>Select an event to view registered students and mark their attendance.</p>
+    </div>
+
+    <div class="attendance-controls">
+
+        <select id="attendanceEvent">
+            <option value="">Select an Event</option>
+        </select>
+
+        <button type="button" id="loadAttendanceBtn">
+            Load Students →
+        </button>
+
+    </div>
+
+    <div id="attendanceList">
+        <p>Select an event to view registered students.</p>
+    </div>
+
+</section>
+
+
+    <script type="module" src="admin.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>

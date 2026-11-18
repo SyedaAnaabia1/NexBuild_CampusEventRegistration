@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Campus Events</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <button id="themeToggle" type="button">
+    🌙 Dark Mode
+</button>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <section class="events-header">
+        <h1>Explore Campus Events</h1>
+        <p>Discover events, workshops and activities happening on campus.</p>
+    </section>
+
+    <main class="events-container">
+    <h2>Upcoming Events</h2>
+    <div class="event-filters">
+
+        <input
+            type="text"
+            id="eventSearch"
+            placeholder="🔍 Search events..."
+        >
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="Technology">Technology</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Debate">Debate</option>
+            <option value="Sports">Sports</option>
+            <option value="Arts">Arts</option>
+        </select>
+
+    </div>
+
+    <div id="eventsList" class="events-grid">
+        <p>Loading events...</p>
+    </div>
+</main>
+
+    <script type="module" src="events.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>
