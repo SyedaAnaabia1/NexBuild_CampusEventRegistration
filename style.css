@@ -237,7 +237,6 @@ section {
   margin-top: 17px;
 }
 
-/* REGISTRATION STATUS */
 .event-card .status {
   color: var(--success);
   font-weight: 700;
@@ -526,7 +525,6 @@ footer p {
     line-height: 1.7;
 }
 
-/* CATEGORY */
 .event-card .event-category {
     margin-top: 5px;
     margin-bottom: 12px;
@@ -852,7 +850,6 @@ body.dark-theme .event-filters select {
     border-color: #526767;
 }
 
-/* ADMIN DASHBOARD STATISTICS */
 
 .admin-stats {
     max-width: 1200px;
@@ -904,7 +901,6 @@ body.dark-theme .event-filters select {
     margin: 0;
 }
 
-/* MOBILE RESPONSIVE */
 
 @media (max-width: 900px) {
     .stats-container {
@@ -922,9 +918,6 @@ body.dark-theme .event-filters select {
     }
 }
 
-/* =================================
-   ATTENDANCE MANAGEMENT
-================================= */
 
 .attendance-section {
     max-width: 1100px;
@@ -960,7 +953,6 @@ body.dark-theme .event-filters select {
     line-height: 1.7;
 }
 
-/* Dropdown and Load Button */
 
 .attendance-controls {
     display: flex;
@@ -1000,7 +992,6 @@ body.dark-theme .event-filters select {
     transform: translateY(-2px);
 }
 
-/* Student Cards */
 
 #attendanceList {
     display: grid;
@@ -1040,9 +1031,6 @@ body.dark-theme .event-filters select {
     font-size: 13px;
     margin-bottom: 20px;
 }
-
-/* Present and Absent Buttons */
-
 .attendance-card button {
     padding: 10px 18px;
     border: none;
@@ -1068,9 +1056,6 @@ body.dark-theme .event-filters select {
     opacity: 0.85;
     transform: translateY(-2px);
 }
-
-/* Mobile Responsive */
-
 @media (max-width: 650px) {
 
     .attendance-section {

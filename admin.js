@@ -38,8 +38,6 @@ console.log("Profile Error:", profileError);
     return true;
 }
 
-// ADMIN DASHBOARD STATISTICS
-
 async function loadAdminStats() {
 
     const totalEventsEl = document.getElementById("totalEvents");
@@ -374,9 +372,6 @@ if (!Number.isInteger(Number(capacity)) || Number(capacity) < 1) {
     }
 }
 
-
-
-
 async function deleteEvent(eventId) {
 
     const confirmDelete = confirm(
@@ -400,15 +395,10 @@ async function deleteEvent(eventId) {
 
 loadAdminEvents();
 
-// ===============================
-// STUDENT ATTENDANCE MANAGEMENT
-// ===============================
-
 const attendanceEvent = document.getElementById("attendanceEvent");
 const loadAttendanceBtn = document.getElementById("loadAttendanceBtn");
 const attendanceList = document.getElementById("attendanceList");
 
-// Load events in dropdown
 async function loadAttendanceEvents() {
 
     const isAdmin = await checkAdmin();
@@ -438,9 +428,6 @@ async function loadAttendanceEvents() {
         attendanceEvent.appendChild(option);
     });
 }
-
-
-// Load registered students
 async function loadAttendanceStudents() {
 
     const eventId = attendanceEvent.value;
@@ -468,7 +455,6 @@ async function loadAttendanceStudents() {
             "No students registered for this event.";
         return;
     }
-// Fetch student names from profiles table
 const studentIds = registrations.map(
     registration => registration.student_id
 );
@@ -551,8 +537,6 @@ studentText.textContent =
     });
 }
 
-
-// Save attendance in Supabase
 async function markAttendance(eventId, studentId, status) {
 
     const { data: { user }, error: userError } =
@@ -585,13 +569,9 @@ async function markAttendance(eventId, studentId, status) {
     loadAttendanceStudents();
 }
 
-
-// Button click
 loadAttendanceBtn.addEventListener(
     "click",
     loadAttendanceStudents
 );
 
-
-// Load event dropdown when admin page opens
 loadAttendanceEvents();
