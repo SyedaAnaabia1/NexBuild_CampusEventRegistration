@@ -8,9 +8,9 @@ The system helps students explore campus events and register online, while organ
 
 https://campusevent-website.netlify.app/
 
-##Features
+## Features
 
-#Student Features
+# Student Features
 - Student signup and login
 - Browse available campus events
 - Search events and filter by category
