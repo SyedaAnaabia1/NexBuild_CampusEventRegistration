@@ -118,8 +118,7 @@
 
     <h2>Welcome Back!</h2>
     <p>Login to your account</p>
-    <h2>Welcome Back!</h2>
-<p>Login to your account</p>
+    
 
 <form id="loginForm">
     <input type="email" id="loginEmail"
@@ -145,6 +144,24 @@
     </footer>
 
     <script type="module" src="script.js"></script>
-    <script src="theme.js"></script>
+<script>
+window.togglePassword = function(inputId, button) {
+    const passwordInput = document.getElementById(inputId);
+
+    if (!passwordInput) {
+        console.error("Password input not found:", inputId);
+        return;
+    }
+
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+        button.textContent = "Hide";
+    } else {
+        passwordInput.type = "password";
+        button.textContent = "Show";
+    }
+};
+</script>
+<script src="theme.js"></script>
 </body>
 </html>
